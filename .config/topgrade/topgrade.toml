@@ -1,8 +1,7 @@
 [misc]
 run_in_tmux = true
-no_self_update = true
-skip_notify = true
-disable = ["containers", "jetbrains_toolbox", "vim", "uv"]
+notify_end = "never"
+disable = ["self_update","containers", "jetbrains_toolbox", "vim", "uv"]
 
 [git]
 pull_predefined = false
